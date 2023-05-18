@@ -48,5 +48,6 @@ local queue = Tablua.Queue()
 
 ```
 
+[Set Wiki Page](Set)
 Links to wiki pages will go here.....  either I'm still working on it or more likely I forget to get to it. Whoops!
 
